@@ -171,3 +171,17 @@ body:has(.drawer[open]) { overflow:hidden; }
   .drawer-cover { height:210px; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .project-card img,.drawer { transition:none; } }
+.duo {display:grid;grid-template-columns:64% 36%;aspect-ratio:16/9;overflow:hidden;width:100%;gap:2px}
+.duo img,.project-card .duo img {height:100%;width:100%;object-fit:cover;min-height:0}
+.minilinks {display:flex;flex-wrap:wrap;gap:12px 24px;margin:20px 0}
+.minilinks a,.mini-item a,.project-index a {color:var(--teal);font-weight:600;text-decoration:none}
+.minilinks a:hover,.mini-item a:hover,.project-index a:hover {text-decoration:underline}
+.mini-item {display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:5%;padding:36px 0;border-top:1px solid var(--line);scroll-margin-top:12px}
+.mini-item h3 {font-size:clamp(24px,2.5vw,38px);margin:12px 0}
+.mini-item p {line-height:1.8}
+.mini-item .case-video {margin:0;min-width:0}
+.mini-item .case-video-heading h3 {font-size:15px}
+#bridge .case-video {width:min(100%,360px);justify-self:center}
+#bridge .case-video-frame {aspect-ratio:9/16;max-height:none}
+#bridge .case-video-heading span {display:none}
+@media(max-width:780px){.mini-item {grid-template-columns:1fr;gap:16px}.project-index a {white-space:nowrap}.minilinks {font-size:14px}}

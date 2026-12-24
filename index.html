@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f9f7">
-  <meta name="description" content="李嘉骏的游戏系统策划与关卡策划作品集，展示玩法规则、战斗遭遇、关卡推进与叙事系统项目。">
-  <title>李嘉骏 | 游戏系统策划 · 关卡策划作品集</title>
+  <meta name="description" content="李嘉骏的游戏策划作品集，包含 AI 关卡工具、路线规划、战斗系统和 Godot 小游戏。">
+  <title>李嘉骏 | AI 游戏 · 技术策划 · 系统与关卡设计</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231b2930'/%3E%3Cpath d='M17 18h30v8H25v12h22v8H17z' fill='%23e56a4d'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -24,88 +24,107 @@
 
   <main id="top">
     <section class="intro page-width" aria-labelledby="intro-title">
-      <p class="eyebrow">游戏系统策划 / 关卡策划</p>
+      <p class="eyebrow">AI 游戏 / 技术策划 / 系统与关卡设计</p>
       <h1 id="intro-title">让规则成为<span>可感知的体验。</span></h1>
       <div class="intro-bottom">
-        <p>我是李嘉骏，游戏设计硕士在读，求职方向为系统策划与关卡策划。关注玩法规则、战斗节奏与空间引导，并用 UE5 和 Unity 验证可玩的体验。</p>
-        <p class="intro-meta"><span>项目案例 <strong>09</strong></span><span>2022 - 2026</span></p>
+        <p>我是李嘉骏，游戏设计硕士在读，我用 Unity 开发 AI 辅助关卡工具，让设计师用自然语言改动机关、检查探索路线，也用 UE5 和 Godot 制作战斗与交互原型。</p>
+        <p class="intro-meta"><span>项目栏目 <strong>12</strong></span><span>2022 - 2026</span></p>
       </div>
     </section>
 
     <section class="project-index page-width" id="projects" aria-labelledby="projects-title">
       <div class="section-heading">
         <h2 id="projects-title">项目索引</h2>
-        <p>玩法系统、战斗遭遇与关卡设计</p>
+        <p><a href="#apiroom">AI 关卡工具 ↘</a>　<a href="#route">路线追踪 ↘</a>　<a href="#mini">小游戏集 ↘</a></p>
       </div>
-      <div class="project-grid">
+      <div class="project-grid"><button type="button" class="project-card" data-project="apiroom" aria-haspopup="dialog" aria-controls="site-drawer">
+ <img src="assets/apiroom.jpg" alt="" width="1280" height="720"><span class="card-line"><span class="project-number">01</span><span class="project-type">AI 关卡编辑 / Unity</span></span>
+ <span class="card-title">APIROOM</span><span class="card-summary">用自然语言调整机关，在关卡里验证开门条件</span><span class="card-action">项目速览 ↗</span></button>
+ <button type="button" class="project-card" data-project="route" aria-haspopup="dialog" aria-controls="site-drawer">
+ <img src="assets/route.jpg" alt="" width="1280" height="720"><span class="card-line"><span class="project-number">02</span><span class="project-type">AI 探索规划 / Unity NavMesh</span></span>
+ <span class="card-title">路线追踪</span><span class="card-summary">从必经点到区域覆盖，检查奖励是否真的可达</span><span class="card-action">项目速览 ↗</span></button>
+ 
         <button class="project-card" type="button" data-project="butterfly" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开蝶梦项目速览">
           <img src="assets/p09-2.jpg" alt="《蝶梦》中玩家探索火光照亮的遗迹场景" width="900" height="530">
-          <span class="card-line"><span class="project-number">01</span><span class="project-type">战斗与关卡 / UE5</span></span>
+          <span class="card-line"><span class="project-number">03</span><span class="project-type">战斗与关卡 / UE5</span></span>
           <span class="card-title">蝶梦 <span>Butterflydream</span></span>
           <span class="card-summary">战斗反馈、关卡推进与玩家界面</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
         <button class="project-card" type="button" data-project="lotus" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开 Lotus 项目速览">
           <img src="assets/p03-1.jpg" alt="Lotus 的室内叙事场景和角色" width="900" height="530">
-          <span class="card-line"><span class="project-number">02</span><span class="project-type">叙事系统 / Unity</span></span>
+          <span class="card-line"><span class="project-number">04</span><span class="project-type">叙事系统 / Unity</span></span>
           <span class="card-title">Lotus</span>
           <span class="card-summary">以“不死”为主题的世界、角色与分支叙事</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
         <button class="project-card" type="button" data-project="pg" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开 Project PG 项目速览">
           <img src="assets/p16-1.jpg" alt="Project PG 中机甲在沙漠城市战斗的实机画面" width="900" height="530">
-          <span class="card-line"><span class="project-number">03</span><span class="project-type">关卡与战斗 / UE5</span></span>
+          <span class="card-line"><span class="project-number">05</span><span class="project-type">关卡与战斗 / UE5</span></span>
           <span class="card-title">Project PG</span>
           <span class="card-summary">武器配置、沙漠关卡与战斗环境反馈</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
         <button class="project-card" type="button" data-project="mist" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开 Mist 项目速览">
           <img src="assets/p12-1.jpg" alt="Mist 项目的 VR 云雾天空实机画面" width="900" height="530">
-          <span class="card-line"><span class="project-number">04</span><span class="project-type">VR 交互 / UE5</span></span>
+          <span class="card-line"><span class="project-number">06</span><span class="project-type">VR 交互 / UE5</span></span>
           <span class="card-title">Mist</span>
           <span class="card-summary">以实时生成云雾为媒介的自由创作体验</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
         <button class="project-card" type="button" data-project="monster-ball" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开 Monster Ball 项目速览">
           <img src="assets/monster-ball-play.jpg" alt="Monster Ball 弹珠战斗关卡实机画面" width="598" height="602" loading="lazy">
-          <span class="card-line"><span class="project-number">05</span><span class="project-type">局内成长 / Unity · 2025</span></span>
+          <span class="card-line"><span class="project-number">07</span><span class="project-type">局内成长 / Unity · 2025</span></span>
           <span class="card-title">Monster Ball</span>
           <span class="card-summary">怪物、球体、遗物与里程碑构成的成长反馈</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
         <button class="project-card" type="button" data-project="scrapped" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开 Scrapped 项目速览">
           <img src="assets/scrapped-combat.jpg" alt="Scrapped 第一人称射击与敌人遭遇实机画面" width="1920" height="1080" loading="lazy">
-          <span class="card-line"><span class="project-number">06</span><span class="project-type">战斗遭遇 / UE5 · 2026</span></span>
+          <span class="card-line"><span class="project-number">08</span><span class="project-type">战斗遭遇 / UE5 · 2026</span></span>
           <span class="card-title">Scrapped</span>
           <span class="card-summary">可配置的敌人生成、波次与竞技场节奏</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
         <button class="project-card" type="button" data-project="gambling" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开 Let's Go Gambling 项目速览">
           <img src="assets/gambling-wager.jpg" alt="Let's Go Gambling 第一人称下注场景实机画面" width="1920" height="1080" loading="lazy">
-          <span class="card-line"><span class="project-number">07</span><span class="project-type">风险收益 / UE5 · 2026</span></span>
+          <span class="card-line"><span class="project-number">09</span><span class="project-type">风险收益 / UE5 · 2026</span></span>
           <span class="card-title">Let's Go Gambling</span>
           <span class="card-summary">将筹码下注与安保追击连成风险取舍</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
         <button class="project-card project-card-text" type="button" data-project="arkshark" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开 ARKShark 项目速览">
-          <span class="card-line"><span class="project-number">08</span><span class="project-type">独立原型 / UE5 · 2026</span></span>
+          <span class="card-line"><span class="project-number">10</span><span class="project-type">独立原型 / UE5 · 2026</span></span>
           <span class="card-title">ARKShark</span>
           <span class="card-summary">鲨鱼主题第三人称玩法与战斗反馈验证</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
         <button class="project-card" type="button" data-project="shadow-magic" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开 Shadow Magic 项目速览">
           <img src="assets/shadow-magic-stage.jpg" alt="Shadow Magic 中角色穿过红幕舞台与卡牌平台的实机画面" width="1280" height="720" loading="lazy">
-          <span class="card-line"><span class="project-number">09</span><span class="project-type">平台关卡 / Unity · 2026</span></span>
+          <span class="card-line"><span class="project-number">11</span><span class="project-type">平台关卡 / Unity · 2026</span></span>
           <span class="card-title">Shadow Magic</span>
           <span class="card-summary">舞台、光影与卡牌平台构成的关卡体验</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
-        </button>
+        </button><button type="button" class="project-card" data-project="mini" aria-haspopup="dialog" aria-controls="site-drawer">
+ <span class="duo"><img src="assets/bus.jpg" alt=""><img src="assets/bridge.jpg" alt=""></span><span class="card-line"><span class="project-number">12</span><span class="project-type">Godot / 2 个子项目</span></span>
+ <span class="card-title">小游戏集</span><span class="card-summary">别坐过站　·　湘西赶尸人「风雨桥」</span><span class="card-action">浏览两款游戏 ↗</span></button>
+ 
       </div>
     </section>
 
-    <section class="case" id="butterfly" aria-labelledby="butterfly-title">
+    <section class="case" id="apiroom" aria-labelledby="apiroom-title"><div class="case-inner page-width">
+ <div class="case-heading"><span>01 / AI LEVEL AUTHORING</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+ <div class="case-title-row"><div><h2 id="apiroom-title">APIROOM</h2><p class="case-lead">如果让模型把开关移到门的另一侧，怎样保证它仍然能打开原来的门？</p></div><p class="case-facts">Unity · C#<br>编辑器工具 / 交互原型</p></div>
+ <div class="case-video"><div class="case-video-heading"><h3>房间编辑与第一人称试走</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/apiroom.jpg" aria-label="房间编辑与第一人称试走" src="assets/apiroom.mp4"></video><button class="case-video-poster" type="button" aria-label="播放房间编辑与第一人称试走"><img src="assets/apiroom.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div><div class="case-body"><div><h3>把现场交给模型</h3><p>我在 Unity 编辑器里读取当前房间的布局，为门和控制器保留独立标识。设计师输入调整要求时，模型可以结合已有场景修改对象，保留之前手工摆好的部分。</p></div><div><h3>让规则约束生成</h3><p>把「一只开关对应一扇门」写成可检查的配对规则。应用改动前检查目标是否存在、配对是否冲突。等待模型回复时若场景已被改动，就中止这次写入，避免覆盖新编辑。</p></div><div><h3>回到玩家视角</h3><p>在俯视图里调整隔墙和机关后，进入第一人称试走。检查开关能否接近、触发后哪扇门打开，以及玩家站在开关旁能否看到通路的变化。</p></div></div>
+ <div class="case-next"><a href="#route">下一站 <strong>路线追踪</strong> →</a></div></div></section>
+ <section class="case" id="route" aria-labelledby="route-title"><div class="case-inner page-width">
+ <div class="case-heading"><span>02 / AI ROUTE PLANNING</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+ <div class="case-title-row"><div><h2 id="route-title">路线追踪</h2><p class="case-lead">一条穿过区域边缘的最短路，能让玩家看到我放在深处的奖励吗？</p></div><p class="case-facts">APIROOM · 探索模块<br>Unity NavMesh / 本地大模型</p></div>
+ <div class="case-video"><div class="case-video-heading"><h3>地形标注、路线生成与覆盖检查</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/route.jpg" aria-label="地形标注、路线生成与覆盖检查" src="assets/route.mp4"></video><button class="case-video-poster" type="button" aria-label="播放地形标注、路线生成与覆盖检查"><img src="assets/route.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div><div class="case-body"><div><h3>定义探索目标</h3><p>我把关卡意图拆成起终点、按序经过的区域、各区最低覆盖率和总路程上限。先计算直接连通各点的基准路线，找出哪些区域虽然经过，却几乎没有被探索。</p></div><div><h3>分开规划与验证</h3><p>将区域和当前路线信息交给本地模型，用结构化操作调整探索方案。Unity 通过 NavMesh 逐段检查路径能否走通，再比较直接路线和调整后的区域覆盖率。</p></div><div><h3>保留人工决定</h3><p>区分模型生成的奖励与设计师手动修改的奖励。重新规划时保留手调位置，检查路径能否到达奖励点。多层建筑还要考虑高度差，避免把楼下经过误算成楼上已探索。</p></div></div>
+ <div class="case-next"><a href="#butterfly">下一站 <strong>蝶梦</strong> →</a></div></div></section>
+ <section class="case" id="butterfly" aria-labelledby="butterfly-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>01 / GAMEPLAY & COMBAT</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>03 / GAMEPLAY & COMBAT</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row">
           <div><h2 id="butterfly-title">蝶梦 <em>Butterflydream</em></h2><p class="case-lead">类魂 ARPG 中，战斗要如何让玩家读懂每一次出手和受击？</p></div>
           <p class="case-facts">团队项目 · 2024<br>Unreal Engine 5<br>玩法实现 / 战斗反馈 / UI</p>
@@ -135,7 +154,7 @@
 
     <section class="case" id="lotus" aria-labelledby="lotus-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>02 / NARRATIVE SYSTEM</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>04 / NARRATIVE SYSTEM</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row">
           <div><h2 id="lotus-title">Lotus</h2><p class="case-lead">在没有死亡的世界里，玩家如何通过选择建立自己的立场？</p></div>
           <p class="case-facts">团队项目 · 2022<br>Unity 3D<br>策划 / 写作 / 角色 / 音乐</p>
@@ -165,7 +184,7 @@
 
     <section class="case" id="pg" aria-labelledby="pg-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>03 / LEVEL & COMBAT</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>05 / LEVEL & COMBAT</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row">
           <div><h2 id="pg-title">Project PG</h2><p class="case-lead">用地形、路径与火力配置组织一场逐步升级的机甲战斗。</p></div>
           <p class="case-facts">团队项目 · 2024<br>Unreal Engine 5<br>关卡 / 地形 / 特效 / 程序</p>
@@ -195,7 +214,7 @@
 
     <section class="case" id="mist" aria-labelledby="mist-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>04 / VR INTERACTION</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>06 / VR INTERACTION</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row">
           <div><h2 id="mist-title">Mist</h2><p class="case-lead">把云当作画布，让玩家在虚拟天空中即时创造与观察。</p></div>
           <p class="case-facts">个人项目 · 2024<br>Unreal Engine 5 / Meta Quest<br>粒子 / 场景 / VR 交互</p>
@@ -225,7 +244,7 @@
 
     <section class="case" id="monster-ball" aria-labelledby="monster-ball-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>05 / PROGRESSION & FEEDBACK</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>07 / PROGRESSION & FEEDBACK</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row"><div><h2 id="monster-ball-title">Monster Ball</h2><p class="case-lead">让球体差异、战斗反馈和局内成长形成清晰的选择。</p></div><p class="case-facts">团队项目 · 2025<br>Unity · 演示稿名 CUPI<br>系统实现 / 战斗反馈</p></div>
         <a class="case-cover" href="assets/monster-ball-play.jpg" target="_blank" rel="noopener"><img src="assets/monster-ball-play.jpg" alt="Monster Ball 弹珠战斗关卡全景" width="598" height="602" loading="lazy"></a>
         <div class="case-body">
@@ -243,7 +262,7 @@
 
     <section class="case" id="scrapped" aria-labelledby="scrapped-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>06 / COMBAT ENCOUNTER</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>08 / COMBAT ENCOUNTER</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row"><div><h2 id="scrapped-title">Scrapped</h2><p class="case-lead">用敌人生成规则和波次变化控制竞技场的战斗压力。</p></div><p class="case-facts">团队项目 · 2026<br>Unreal Engine 5<br>敌人系统 / 遭遇设计</p></div>
         <div class="case-video">
           <div class="case-video-heading"><h3>实机流程</h3><span>完整游玩演示</span></div>
@@ -270,7 +289,7 @@
 
     <section class="case" id="gambling" aria-labelledby="gambling-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>07 / RISK & REWARD</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>09 / RISK & REWARD</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row"><div><h2 id="gambling-title">Let's Go Gambling</h2><p class="case-lead">下注能带来收益，也会把玩家推入更高的追击压力。</p></div><p class="case-facts">团队项目 · 2026<br>Unreal Engine 5<br>玩法规则 / 风险收益</p></div>
         <div class="case-video">
           <div class="case-video-heading"><h3>实机流程</h3><span>完整游玩演示</span></div>
@@ -297,7 +316,7 @@
 
     <section class="case" id="arkshark" aria-labelledby="arkshark-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>08 / SOLO PROTOTYPE</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>10 / SOLO PROTOTYPE</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row"><div><h2 id="arkshark-title">ARKShark</h2><p class="case-lead">用一个可玩的第三人称原型检验战斗、反馈和关卡流程。</p></div><p class="case-facts">个人项目 · 2026<br>Unreal Engine 5<br>独立玩法原型</p></div>
         <div class="case-body">
           <div><h3>玩法框架</h3><p>独立搭建鲨鱼主题第三人称原型，整合敌人、地图流程与玩家界面。</p></div>
@@ -311,7 +330,7 @@
 
     <section class="case" id="shadow-magic" aria-labelledby="shadow-magic-title">
       <div class="case-inner page-width">
-        <div class="case-heading"><span>09 / PLATFORM & STAGE</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+        <div class="case-heading"><span>11 / PLATFORM & STAGE</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row"><div><h2 id="shadow-magic-title">Shadow Magic</h2><p class="case-lead">在幕布、聚光灯与卡牌平台之间，推进一段舞台式闯关体验。</p></div><p class="case-facts">团队项目 · 2026<br>Unity<br>平台闯关 / 关卡呈现</p></div>
         <div class="case-video">
           <div class="case-video-heading"><h3>实机流程</h3><span>完整游玩演示</span></div>
@@ -332,13 +351,18 @@
           <figure><a href="assets/shadow-magic-cards.jpg" target="_blank" rel="noopener"><img src="assets/shadow-magic-cards.jpg" alt="Shadow Magic 第二幕的卡牌平台与聚光灯" width="1280" height="720" loading="lazy"></a><figcaption>卡牌平台与舞台灯光</figcaption></figure>
           <figure><a href="assets/shadow-magic-stage.jpg" target="_blank" rel="noopener"><img src="assets/shadow-magic-stage.jpg" alt="Shadow Magic 第四幕的角色与卡牌平台" width="1280" height="720" loading="lazy"></a><figcaption>后续关卡中的平台路线</figcaption></figure>
         </div>
-        <div class="case-next"><a href="#projects">返回 <strong>项目索引</strong> <span aria-hidden="true">↑</span></a></div>
+        <div class="case-next"><a href="#mini">下一站 <strong>小游戏集</strong> →</a></div>
       </div>
     </section>
 
-    <section class="about page-width" id="about" aria-labelledby="about-title">
+    <section class="case" id="mini" aria-labelledby="mini-title"><div class="case-inner page-width">
+ <div class="case-heading"><span>12 / SMALL GAMES</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+ <div class="case-title-row"><div><h2 id="mini-title">小游戏集</h2><p class="case-lead">两款 Godot 小游戏，分别从一次小睡和一次握杆出发。</p></div><p class="case-facts">2 个子项目<br>Godot · 玩法原型</p></div>
+ <nav class="minilinks" aria-label="小游戏子项目"><a href="#bus">01　别坐过站 ↘</a><a href="#bridge">02　湘西赶尸人 ↘</a></nav><article id="bus" class="mini-item"><div><p class="eyebrow">01 / 观察与推理</p><h3>别坐过站</h3><p class="case-lead">在 17 路公交上，阿婆只说了晚饭地点的线索。要睡多久，才不会错过那一站？</p><p>检车票、认领失物、整理语音，逐步拼出站棚颜色、站牌文字和匹配顺序。拖动视角看左窗外，等车停稳再决定是否下车。</p><p>小睡能加分，车却不会停。睡过了消息时限，就得带着残缺的线索判断。正确下车占 50 分，三件小事各 10 分，休息最多 20 分。</p><a href="#mini">↑ 小游戏集</a></div><div class="case-video"><div class="case-video-heading"><h3>别坐过站 · 原型演示</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/bus.jpg" aria-label="别坐过站 · 原型演示" src="assets/bus.mp4"></video><button class="case-video-poster" type="button" aria-label="播放别坐过站 · 原型演示"><img src="assets/bus.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div></article><article id="bridge" class="mini-item"><div><p class="eyebrow">02 / 双手协作与物理平衡</p><h3>湘西赶尸人 · 风雨桥</h3><p class="case-lead">一杆横在桥上，两端同时受力。是继续赶路，还是先稳住即将掉队的行尸？</p><p>左右手分别控制握点与推力。改变握距调整杠杆，交替推进，哪一端受压就给哪一端补力。行尸稳定受托 3 秒后染成金色，飞入乾坤袋。</p><p>60 秒内走完 83 米并至少收纳一具。行尸滑出杆侧后，黄环提示短暂的救回机会。临近终点时，只有已经入袋的数量计入成绩。</p><a href="#mini">↑ 小游戏集</a></div><div class="case-video"><div class="case-video-heading"><h3>湘西赶尸人 · 风雨桥 · 原型演示</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/bridge.jpg" aria-label="湘西赶尸人 · 风雨桥 · 原型演示" src="assets/bridge.mp4"></video><button class="case-video-poster" type="button" aria-label="播放湘西赶尸人 · 风雨桥 · 原型演示"><img src="assets/bridge.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div></article>
+ <div class="case-next"><a href="#projects">下一站 <strong>项目索引</strong> →</a></div></div></section>
+ <section class="about page-width" id="about" aria-labelledby="about-title">
       <div><p class="eyebrow">ABOUT</p><h2 id="about-title">从规则与空间出发，回到玩家感受。</h2></div>
-      <div><p>我目前在罗切斯特理工大学攻读游戏设计硕士，曾在北方工业大学学习数字媒体技术。求职方向为游戏系统策划与关卡策划，项目涉及局内成长、战斗遭遇、叙事探索及空间交互。</p><p>我关注规则如何推动选择，关卡如何引导行动，以及玩家能否及时理解系统反馈；通过可玩的流程反复验证这些设计目标。</p></div>
+      <div><p>我目前在罗切斯特理工大学攻读游戏设计硕士，曾在北方工业大学学习数字媒体技术。关注 AI 辅助设计、游戏系统与关卡策划，项目涉及局内成长、战斗遭遇、叙事探索及空间交互。</p><p>我关注规则如何推动选择，关卡如何引导行动，以及玩家能否及时理解系统反馈；通过可玩的流程反复验证这些设计目标。</p></div>
     </section>
   </main>
 

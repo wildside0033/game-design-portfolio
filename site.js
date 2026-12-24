@@ -64,9 +64,9 @@ function showProject(id) {
   title.id = 'drawer-title';
   const lead = element('p', 'drawer-lead', section.querySelector('.case-lead').textContent);
   const facts = element('p', 'drawer-meta', section.querySelector('.case-facts').innerText);
-  const image = card.querySelector('img');
-  const cover = image?.cloneNode();
-  if (cover) cover.className = 'drawer-cover';
+  const image = card.querySelector('.duo') || card.querySelector('img');
+  const cover = image?.cloneNode(true);
+  if (cover) cover.classList.add('drawer-cover');
   const details = element('div', 'drawer-details');
   section.querySelectorAll('.case-body > div').forEach((block) => {
     const item = element('section');
@@ -74,6 +74,7 @@ function showProject(id) {
     item.append(element('p', '', block.querySelector('p').textContent));
     details.append(item);
   });
+  if (id === 'mini') details.append(section.querySelector('.minilinks').cloneNode(true));
   const actions = element('div', 'drawer-actions');
   const full = element('a', '', '查看完整案例 ↗');
   full.href = `#${id}`;
@@ -100,5 +101,11 @@ drawer.addEventListener('click', (event) => {
   const switchButton = event.target.closest('[data-switch-project]');
   if (switchButton?.dataset.switchProject) showProject(switchButton.dataset.switchProject);
   const link = event.target.closest('a');
-  if (link) drawer.close();
+  if (link) { drawer.close(); if (link.hash && location.hash === link.hash) document.getElementById(link.hash.slice(1))?.scrollIntoView(); }
+});
+
+document.querySelectorAll('.case-video video').forEach(video => {
+  video.addEventListener('play', () => {
+    document.querySelectorAll('.case-video video').forEach(other => { if (other !== video) other.pause(); });
+  });
 });
