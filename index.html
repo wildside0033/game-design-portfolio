@@ -35,7 +35,7 @@
     <section class="project-index page-width" id="projects" aria-labelledby="projects-title">
       <div class="section-heading">
         <h2 id="projects-title">项目索引</h2>
-        <p><a href="#apiroom">AI 关卡工具 ↘</a>　<a href="#route">路线追踪 ↘</a>　<a href="#mini">小游戏集 ↘</a></p>
+        <p><a href="#apiroom">AI 关卡工具 ↘</a>　<a href="#route">路线追踪 ↘</a>　<a href="#mini">AI 小游戏集 ↘</a></p>
       </div>
       <div class="project-grid"><button type="button" class="project-card" data-project="apiroom" aria-haspopup="dialog" aria-controls="site-drawer">
  <img src="assets/apiroom.jpg" alt="" width="1280" height="720"><span class="card-line"><span class="project-number">01</span><span class="project-type">AI 关卡编辑 / Unity</span></span>
@@ -43,11 +43,11 @@
  <button type="button" class="project-card" data-project="route" aria-haspopup="dialog" aria-controls="site-drawer">
  <img src="assets/route.jpg" alt="" width="1280" height="720"><span class="card-line"><span class="project-number">02</span><span class="project-type">AI 探索规划 / Unity NavMesh</span></span>
  <span class="card-title">路线追踪</span><span class="card-summary">从必经点到区域覆盖，检查奖励是否真的可达</span><span class="card-action">项目速览 ↗</span></button>
- 
+
         <button class="project-card" type="button" data-project="butterfly" aria-haspopup="dialog" aria-controls="site-drawer" aria-label="打开蝶梦项目速览">
           <img src="assets/p09-2.jpg" alt="《蝶梦》中玩家探索火光照亮的遗迹场景" width="900" height="530">
           <span class="card-line"><span class="project-number">03</span><span class="project-type">战斗与关卡 / UE5</span></span>
-          <span class="card-title">蝶梦 <span>Butterflydream</span></span>
+          <span class="card-title">蝶梦 <span>Butterfly Dream</span></span>
           <span class="card-summary">战斗反馈、关卡推进与玩家界面</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button>
@@ -106,27 +106,27 @@
           <span class="card-summary">舞台、光影与卡牌平台构成的关卡体验</span>
           <span class="card-action">项目速览 <span aria-hidden="true">↗</span></span>
         </button><button type="button" class="project-card" data-project="mini" aria-haspopup="dialog" aria-controls="site-drawer">
- <span class="duo"><img src="assets/bus.jpg" alt=""><img src="assets/bridge.jpg" alt=""></span><span class="card-line"><span class="project-number">12</span><span class="project-type">Godot / 2 个子项目</span></span>
- <span class="card-title">小游戏集</span><span class="card-summary">别坐过站　·　湘西赶尸人「风雨桥」</span><span class="card-action">浏览两款游戏 ↗</span></button>
- 
+ <span class="duo"><img src="assets/bus.jpg" alt=""><img src="assets/bridge.jpg" alt=""></span><span class="card-line"><span class="project-number">12</span><span class="project-type">AI 辅助开发 / Godot</span></span>
+ <span class="card-title">AI 小游戏集</span><span class="card-summary">别坐过站　·　湘西赶尸人「风雨桥」</span><span class="card-action">浏览两款游戏 ↗</span></button>
+
       </div>
     </section>
 
     <section class="case" id="apiroom" aria-labelledby="apiroom-title"><div class="case-inner page-width">
  <div class="case-heading"><span>01 / AI LEVEL AUTHORING</span><button type="button" data-open-menu>项目目录 ☷</button></div>
  <div class="case-title-row"><div><h2 id="apiroom-title">APIROOM</h2><p class="case-lead">如果让模型把开关移到门的另一侧，怎样保证它仍然能打开原来的门？</p></div><p class="case-facts">Unity · C#<br>编辑器工具 / 交互原型</p></div>
- <div class="case-video"><div class="case-video-heading"><h3>房间编辑与第一人称试走</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/apiroom.jpg" aria-label="房间编辑与第一人称试走" src="assets/apiroom.mp4"></video><button class="case-video-poster" type="button" aria-label="播放房间编辑与第一人称试走"><img src="assets/apiroom.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div><div class="case-body"><div><h3>把现场交给模型</h3><p>我在 Unity 编辑器里读取当前房间的布局，为门和控制器保留独立标识。设计师输入调整要求时，模型可以结合已有场景修改对象，保留之前手工摆好的部分。</p></div><div><h3>让规则约束生成</h3><p>把「一只开关对应一扇门」写成可检查的配对规则。应用改动前检查目标是否存在、配对是否冲突。等待模型回复时若场景已被改动，就中止这次写入，避免覆盖新编辑。</p></div><div><h3>回到玩家视角</h3><p>在俯视图里调整隔墙和机关后，进入第一人称试走。检查开关能否接近、触发后哪扇门打开，以及玩家站在开关旁能否看到通路的变化。</p></div></div>
+ <div class="case-video"><div class="case-video-heading"><h3>房间编辑与第一人称试走</h3><a class="demo-link" href="assets/apiroom.mp4" download>下载演示视频 ↓</a></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/apiroom.jpg" aria-label="房间编辑与第一人称试走" src="assets/apiroom.mp4"></video><button class="case-video-poster" type="button" aria-label="播放房间编辑与第一人称试走"><img src="assets/apiroom.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div><div class="case-body"><div><h3>把现场交给模型</h3><p>我在 Unity 编辑器里读取当前房间的布局，为门和控制器保留独立标识。设计师输入调整要求时，模型可以结合已有场景修改对象，保留之前手工摆好的部分。</p></div><div><h3>让规则约束生成</h3><p>把「一只开关对应一扇门」写成可检查的配对规则。应用改动前检查目标是否存在、配对是否冲突。等待模型回复时若场景已被改动，就中止这次写入，避免覆盖新编辑。</p></div><div><h3>回到玩家视角</h3><p>在俯视图里调整隔墙和机关后，进入第一人称试走。检查开关能否接近、触发后哪扇门打开，以及玩家站在开关旁能否看到通路的变化。</p></div></div>
  <div class="case-next"><a href="#route">下一站 <strong>路线追踪</strong> →</a></div></div></section>
  <section class="case" id="route" aria-labelledby="route-title"><div class="case-inner page-width">
  <div class="case-heading"><span>02 / AI ROUTE PLANNING</span><button type="button" data-open-menu>项目目录 ☷</button></div>
  <div class="case-title-row"><div><h2 id="route-title">路线追踪</h2><p class="case-lead">一条穿过区域边缘的最短路，能让玩家看到我放在深处的奖励吗？</p></div><p class="case-facts">APIROOM · 探索模块<br>Unity NavMesh / 本地大模型</p></div>
- <div class="case-video"><div class="case-video-heading"><h3>地形标注、路线生成与覆盖检查</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/route.jpg" aria-label="地形标注、路线生成与覆盖检查" src="assets/route.mp4"></video><button class="case-video-poster" type="button" aria-label="播放地形标注、路线生成与覆盖检查"><img src="assets/route.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div><div class="case-body"><div><h3>定义探索目标</h3><p>我把关卡意图拆成起终点、按序经过的区域、各区最低覆盖率和总路程上限。先计算直接连通各点的基准路线，找出哪些区域虽然经过，却几乎没有被探索。</p></div><div><h3>分开规划与验证</h3><p>将区域和当前路线信息交给本地模型，用结构化操作调整探索方案。Unity 通过 NavMesh 逐段检查路径能否走通，再比较直接路线和调整后的区域覆盖率。</p></div><div><h3>保留人工决定</h3><p>区分模型生成的奖励与设计师手动修改的奖励。重新规划时保留手调位置，检查路径能否到达奖励点。多层建筑还要考虑高度差，避免把楼下经过误算成楼上已探索。</p></div></div>
+ <div class="case-video"><div class="case-video-heading"><h3>地形标注、路线生成与覆盖检查</h3><a class="demo-link" href="assets/route.mp4" download>下载演示视频 ↓</a></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/route.jpg" aria-label="地形标注、路线生成与覆盖检查" src="assets/route.mp4"></video><button class="case-video-poster" type="button" aria-label="播放地形标注、路线生成与覆盖检查"><img src="assets/route.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div><div class="case-body"><div><h3>定义探索目标</h3><p>我把关卡意图拆成起终点、按序经过的区域、各区最低覆盖率和总路程上限。先计算直接连通各点的基准路线，找出哪些区域虽然经过，却几乎没有被探索。</p></div><div><h3>分开规划与验证</h3><p>将区域和当前路线信息交给本地模型，用结构化操作调整探索方案。Unity 通过 NavMesh 逐段检查路径能否走通，再比较直接路线和调整后的区域覆盖率。</p></div><div><h3>保留人工决定</h3><p>区分模型生成的奖励与设计师手动修改的奖励。重新规划时保留手调位置，检查路径能否到达奖励点。多层建筑还要考虑高度差，避免把楼下经过误算成楼上已探索。</p></div></div>
  <div class="case-next"><a href="#butterfly">下一站 <strong>蝶梦</strong> →</a></div></div></section>
  <section class="case" id="butterfly" aria-labelledby="butterfly-title">
       <div class="case-inner page-width">
         <div class="case-heading"><span>03 / GAMEPLAY & COMBAT</span><button type="button" data-open-menu>项目目录 ☷</button></div>
         <div class="case-title-row">
-          <div><h2 id="butterfly-title">蝶梦 <em>Butterflydream</em></h2><p class="case-lead">类魂 ARPG 中，战斗要如何让玩家读懂每一次出手和受击？</p></div>
+          <div><h2 id="butterfly-title">蝶梦 <em>Butterfly Dream</em></h2><p class="case-lead">类魂 ARPG 中，战斗要如何让玩家读懂每一次出手和受击？</p><a class="demo-link" href="https://store.steampowered.com/app/3108990/Butterfly_Dream/?l=schinese" target="_blank" rel="noopener">前往 Steam 商店 ↗</a></div>
           <p class="case-facts">团队项目 · 2024<br>Unreal Engine 5<br>玩法实现 / 战斗反馈 / UI</p>
         </div>
         <div class="case-video">
@@ -351,14 +351,14 @@
           <figure><a href="assets/shadow-magic-cards.jpg" target="_blank" rel="noopener"><img src="assets/shadow-magic-cards.jpg" alt="Shadow Magic 第二幕的卡牌平台与聚光灯" width="1280" height="720" loading="lazy"></a><figcaption>卡牌平台与舞台灯光</figcaption></figure>
           <figure><a href="assets/shadow-magic-stage.jpg" target="_blank" rel="noopener"><img src="assets/shadow-magic-stage.jpg" alt="Shadow Magic 第四幕的角色与卡牌平台" width="1280" height="720" loading="lazy"></a><figcaption>后续关卡中的平台路线</figcaption></figure>
         </div>
-        <div class="case-next"><a href="#mini">下一站 <strong>小游戏集</strong> →</a></div>
+        <div class="case-next"><a href="#mini">下一站 <strong>AI 小游戏集</strong> →</a></div>
       </div>
     </section>
 
     <section class="case" id="mini" aria-labelledby="mini-title"><div class="case-inner page-width">
- <div class="case-heading"><span>12 / SMALL GAMES</span><button type="button" data-open-menu>项目目录 ☷</button></div>
- <div class="case-title-row"><div><h2 id="mini-title">小游戏集</h2><p class="case-lead">两款 Godot 小游戏，分别从一次小睡和一次握杆出发。</p></div><p class="case-facts">2 个子项目<br>Godot · 玩法原型</p></div>
- <nav class="minilinks" aria-label="小游戏子项目"><a href="#bus">01　别坐过站 ↘</a><a href="#bridge">02　湘西赶尸人 ↘</a></nav><article id="bus" class="mini-item"><div><p class="eyebrow">01 / 观察与推理</p><h3>别坐过站</h3><p class="case-lead">在 17 路公交上，阿婆只说了晚饭地点的线索。要睡多久，才不会错过那一站？</p><p>检车票、认领失物、整理语音，逐步拼出站棚颜色、站牌文字和匹配顺序。拖动视角看左窗外，等车停稳再决定是否下车。</p><p>小睡能加分，车却不会停。睡过了消息时限，就得带着残缺的线索判断。正确下车占 50 分，三件小事各 10 分，休息最多 20 分。</p><a href="#mini">↑ 小游戏集</a></div><div class="case-video"><div class="case-video-heading"><h3>别坐过站 · 原型演示</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/bus.jpg" aria-label="别坐过站 · 原型演示" src="assets/bus.mp4"></video><button class="case-video-poster" type="button" aria-label="播放别坐过站 · 原型演示"><img src="assets/bus.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div></article><article id="bridge" class="mini-item"><div><p class="eyebrow">02 / 双手协作与物理平衡</p><h3>湘西赶尸人 · 风雨桥</h3><p class="case-lead">一杆横在桥上，两端同时受力。是继续赶路，还是先稳住即将掉队的行尸？</p><p>左右手分别控制握点与推力。改变握距调整杠杆，交替推进，哪一端受压就给哪一端补力。行尸稳定受托 3 秒后染成金色，飞入乾坤袋。</p><p>60 秒内走完 83 米并至少收纳一具。行尸滑出杆侧后，黄环提示短暂的救回机会。临近终点时，只有已经入袋的数量计入成绩。</p><a href="#mini">↑ 小游戏集</a></div><div class="case-video"><div class="case-video-heading"><h3>湘西赶尸人 · 风雨桥 · 原型演示</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/bridge.jpg" aria-label="湘西赶尸人 · 风雨桥 · 原型演示" src="assets/bridge.mp4"></video><button class="case-video-poster" type="button" aria-label="播放湘西赶尸人 · 风雨桥 · 原型演示"><img src="assets/bridge.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div></article>
+ <div class="case-heading"><span>12 / AI-ASSISTED GAMES</span><button type="button" data-open-menu>项目目录 ☷</button></div>
+ <div class="case-title-row"><div><h2 id="mini-title">AI 小游戏集</h2><p class="case-lead">我用 AI 辅助开发了两款 Godot 原型。一个让玩家在困意中捕捉线索，一个让玩家用双手控制平衡。</p></div><p class="case-facts">2 个子项目<br>Godot · 玩法原型</p></div>
+ <nav class="minilinks" aria-label="小游戏子项目"><a href="#bus">01　别坐过站 ↘</a><a href="#bridge">02　湘西赶尸人 ↘</a></nav><article id="bus" class="mini-item"><div><p class="eyebrow">01 / AI 辅助开发 · 观察与推理</p><h3>别坐过站</h3><a class="demo-link" download href="downloads/SunsetBus.zip">下载试玩版 ↓　Windows x64 · 37 MB</a><p class="case-lead">在 17 路公交上，阿婆只说了晚饭地点的线索。要睡多久，才不会错过那一站？</p><p>检车票、认领失物、整理语音，逐步拼出站棚颜色、站牌文字和匹配顺序。拖动视角看左窗外，等车停稳再决定是否下车。</p><p>小睡能加分，车却不会停。睡过了消息时限，就得带着残缺的线索判断。正确下车占 50 分，三件小事各 10 分，休息最多 20 分。</p><a href="#mini">↑ AI 小游戏集</a></div><div class="case-video"><div class="case-video-heading"><h3>别坐过站 · 原型演示</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/bus.jpg" aria-label="别坐过站 · 原型演示" src="assets/bus.mp4"></video><button class="case-video-poster" type="button" aria-label="播放别坐过站 · 原型演示"><img src="assets/bus.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div></article><article id="bridge" class="mini-item"><div><p class="eyebrow">02 / AI 辅助开发 · 物理平衡</p><h3>湘西赶尸人 · 风雨桥</h3><a class="demo-link" download href="downloads/WindBridge.zip">下载试玩版 ↓　Windows x64 · 37 MB</a><p class="case-lead">一杆横在桥上，两端同时受力。是继续赶路，还是先稳住即将掉队的行尸？</p><p>左右手分别控制握点与推力。改变握距调整杠杆，交替推进，哪一端受压就给哪一端补力。行尸稳定受托 3 秒后染成金色，飞入乾坤袋。</p><p>60 秒内走完 83 米并至少收纳一具。行尸滑出杆侧后，黄环提示短暂的救回机会。临近终点时，只有已经入袋的数量计入成绩。</p><a href="#mini">↑ AI 小游戏集</a></div><div class="case-video"><div class="case-video-heading"><h3>湘西赶尸人 · 风雨桥 · 原型演示</h3><span>点击封面播放</span></div><div class="case-video-frame"><video controls playsinline preload="none" poster="assets/bridge.jpg" aria-label="湘西赶尸人 · 风雨桥 · 原型演示" src="assets/bridge.mp4"></video><button class="case-video-poster" type="button" aria-label="播放湘西赶尸人 · 风雨桥 · 原型演示"><img src="assets/bridge.jpg" alt="" loading="lazy"><span class="case-video-play" aria-hidden="true">▶</span></button></div></div></article>
  <div class="case-next"><a href="#projects">下一站 <strong>项目索引</strong> →</a></div></div></section>
  <section class="about page-width" id="about" aria-labelledby="about-title">
       <div><p class="eyebrow">ABOUT</p><h2 id="about-title">从规则与空间出发，回到玩家感受。</h2></div>

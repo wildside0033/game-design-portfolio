@@ -185,3 +185,7 @@ body:has(.drawer[open]) { overflow:hidden; }
 #bridge .case-video-frame {aspect-ratio:9/16;max-height:none}
 #bridge .case-video-heading span {display:none}
 @media(max-width:780px){.mini-item {grid-template-columns:1fr;gap:16px}.project-index a {white-space:nowrap}.minilinks {font-size:14px}}
+
+a.demo-link { display:inline-flex; align-items:center; padding:10px 14px; margin:6px 0; border-radius:5px; background:var(--teal); color:white; font-size:14px; font-weight:600; text-decoration:none; line-height:1.5 }
+a.demo-link:hover,a.demo-link:focus-visible {background:var(--ink)}
+.case-video-heading a.demo-link {flex-shrink:0; font-size:13px; padding:7px 10px}

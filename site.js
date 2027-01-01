@@ -75,6 +75,11 @@ function showProject(id) {
     details.append(item);
   });
   if (id === 'mini') details.append(section.querySelector('.minilinks').cloneNode(true));
+  section.querySelectorAll('a.demo-link').forEach(link => {
+    const copy = link.cloneNode(true);
+    if (id === 'mini') copy.textContent = link.closest('article').querySelector('h3').textContent + ' · Windows 试玩 ↓';
+    details.append(copy);
+  });
   const actions = element('div', 'drawer-actions');
   const full = element('a', '', '查看完整案例 ↗');
   full.href = `#${id}`;
