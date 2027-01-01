@@ -77,7 +77,8 @@ function showProject(id) {
   if (id === 'mini') details.append(section.querySelector('.minilinks').cloneNode(true));
   section.querySelectorAll('a.demo-link').forEach(link => {
     const copy = link.cloneNode(true);
-    if (id === 'mini') copy.textContent = link.closest('article').querySelector('h3').textContent + ' · Windows 试玩 ↓';
+    const game = link.closest('.mini-item');
+    if (game) copy.textContent = game.querySelector('h3').textContent + (game.id === 'three-kingdoms' ? ' · 离线网页 ↗' : ' · Windows ↗');
     details.append(copy);
   });
   const actions = element('div', 'drawer-actions');
